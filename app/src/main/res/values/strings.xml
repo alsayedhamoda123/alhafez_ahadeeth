@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">الحافظ في الأحاديث</string>
+    <string name="channel_ward_daily_name">تذكير الورد اليومي</string>
+    <string name="channel_ward_daily_desc">تنبيهات يومية للبدء بورد الحفظ في الوقت الذي تحدده</string>
+    <string name="channel_review_due_name">المراجعات المستحقة</string>
+    <string name="channel_review_due_desc">تنبيهات ذكية عند حلول موعد مراجعة الأحاديث وفق التكرار المتباعد</string>
+    <string name="channel_inactivity_name">رسائل التشجيع</string>
+    <string name="channel_inactivity_desc">تذكير لطيف عند التوقف عن فتح التطبيق أو الحفظ لفترة</string>
+    <string name="channel_daily_hadith_name">حديث اليوم</string>
+    <string name="channel_daily_hadith_desc">إشعار يومي اختياري بحديث مختار يفتح مباشرةً في القارئ</string>
+</resources>

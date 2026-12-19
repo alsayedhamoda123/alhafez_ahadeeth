@@ -1,0 +1,6 @@
+{
+  "name": "الحافظ في الأحاديث",
+  "description": "تطبيق عربي لحفظ الأحاديث النبوية وفهم ألفاظها ومراجعتها بالتكرار المتباعد دون اتصال، يبدأ بالأربعين النووية كاملة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
